@@ -230,7 +230,8 @@ def workshop_resource(path, rel_path, name):
     item = {"name": name, "path": rel_path, "size": os.path.getsize(path)}
     if ext == ".py":
         item["kind"] = "code"
-        item.update(pack(path))
+        # Workshop code is meant to be read in full, so it is never trimmed.
+        item["text"] = read_text(path)
     elif ext in IMAGE_EXTENSIONS:
         item["kind"] = "image"
     elif ext in AUDIO_EXTENSIONS:

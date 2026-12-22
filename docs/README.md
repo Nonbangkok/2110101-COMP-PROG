@@ -42,8 +42,8 @@ the solution source, each test case, and any data files. It also walks every
 `Work-Shop/<name>/` folder: PDFs appear as slide decks, and each `.ipynb` is
 exported to a static HTML reader under `docs/generated/workshops/`. Content over
 32 KB is stored as a preview, with the site linking to the full file. Other
-workshop assets are indexed recursively: Python files use the highlighted code
-viewer, images appear in a gallery, and audio files have an inline player.
+workshop assets are indexed recursively: Python files are embedded in full and
+use the highlighted code viewer, images appear in a gallery, and audio files have an inline player.
 
 ## Files
 
